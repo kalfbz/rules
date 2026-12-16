@@ -1,0 +1,24 @@
+# UPDATE: 2026-12-16
+# DESCRIPTION: Apple Intelligence & Siri AI
+
+payload:
+  - 'gateway.icloud.com'
+  - 'seed.siri.apple.com'
+  - 'probe.icloud.com'
+  - 'metrics.icloud.com'
+  - 'guzzoni.apple.com'
+  - '+.smoot.apple.com'
+  - 'api-siri-prod.apple.com'
+  # Apple Intelligence / Private Cloud Compute
+  - 'apple-relay.apple.com'
+  - 'apple-relay.cloudflare.com'
+  - 'apple-relay.fastly-edge.com'
+  - 'cp4.cloudflare.com'
+  # Apple Intelligence relay / bootstrap
+  - 'apple-relay.mask.apple-dns.net'
+  - 'mask-api.icloud.com'
+  - 'mask-api.fe2.apple-dns.net'
+  - 'apple-relay.akamaized.net'
+  - 'apple-carry-relay.cloudflare.com'
+  # Apple region determination
+  - 'gspe1-ssl.ls.apple.com'
